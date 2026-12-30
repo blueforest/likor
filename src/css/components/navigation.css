@@ -1,0 +1,46 @@
+@layer components {
+  .custom-logo {
+    width: auto;
+    max-height: 3rem;
+  }
+
+  .site-menus,
+  .likor-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+  }
+
+  .likor-menu .sub-menu {
+    padding-inline-start: 1rem;
+    font-size: 0.9375rem;
+  }
+
+  .likor-menu a:hover,
+  .likor-menu .current-menu-item > a {
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+
+  .menu-toggle {
+    display: none;
+    cursor: pointer;
+    padding: 0.75rem;
+  }
+
+  @media (width < 48rem) {
+    .menu-toggle:not([hidden]) {
+      display: block;
+    }
+
+    .menu-toggle:not([hidden])[aria-expanded="false"] + .site-menus {
+      display: none;
+    }
+
+    .site-menus,
+    .site-menus .likor-menu {
+      width: 100%;
+      flex-direction: column;
+    }
+  }
+}

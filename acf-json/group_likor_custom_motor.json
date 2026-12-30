@@ -1,0 +1,78 @@
+{
+  "key": "group_likor_custom_motor",
+  "title": "区块：定制电机",
+  "fields": [
+    {
+      "key": "field_likor_custom_motor_kicker",
+      "label": "顶部小标题",
+      "name": "kicker",
+      "type": "text",
+      "default_value": "OEM solutions"
+    },
+    {
+      "key": "field_likor_custom_motor_section_title",
+      "label": "模块标题",
+      "name": "section_title",
+      "type": "textarea",
+      "instructions": "按回车换行，不需要输入 HTML。",
+      "rows": 2,
+      "new_lines": "",
+      "default_value": "Need a custom\ndrone motor?"
+    },
+    {
+      "key": "field_likor_custom_motor_highlight",
+      "label": "高亮文字",
+      "name": "highlight",
+      "type": "text",
+      "instructions": "在标题末尾以红色显示。留空不显示。"
+    },
+    {
+      "key": "field_likor_custom_motor_section_description",
+      "label": "模块描述",
+      "name": "section_description",
+      "type": "wysiwyg",
+      "tabs": "all",
+      "toolbar": "basic",
+      "media_upload": 0,
+      "instructions": "介绍定制范围与客户需要提供的参数，可使用段落、列表和链接。"
+    },
+    {
+      "key": "field_likor_custom_motor_button",
+      "label": "咨询按钮",
+      "name": "button",
+      "type": "link",
+      "return_format": "array",
+      "instructions": "设置按钮文字和地址。跳到本页询盘表单请填写 #quote。"
+    },
+    {
+      "key": "field_likor_custom_motor_image",
+      "label": "定制电机图片",
+      "name": "image",
+      "type": "image",
+      "return_format": "id",
+      "preview_size": "medium",
+      "instructions": "在媒体库填写图片的替代文本。建议使用横图。"
+    },
+    {
+      "key": "field_likor_custom_motor_video_url",
+      "label": "介绍视频",
+      "name": "video_url",
+      "type": "url",
+      "instructions": "填写 YouTube 视频、Shorts 或 youtu.be 短链接。留空隐藏播放按钮。"
+    },
+    {
+      "key": "field_likor_custom_motor_background_color",
+      "label": "背景颜色",
+      "name": "background_color",
+      "type": "button_group",
+      "choices": { "white": "白色 #ffffff", "warm": "暖灰色 #f8f7f3" },
+      "default_value": "white",
+      "return_format": "value",
+      "allow_null": 0,
+      "layout": "horizontal"
+    }
+  ],
+  "location": [[{ "param": "block", "operator": "==", "value": "acf/custom-motor" }]],
+  "active": true,
+  "show_in_rest": 0
+}

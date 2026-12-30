@@ -1,0 +1,20 @@
+@theme static {
+  --color-brand: #e4002b;
+  --color-warm: #f8f7f3;
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  --color-ink: #18212e;
+  --color-line: #dce1e7;
+}
+
+@layer base {
+  body {
+    color: var(--color-ink);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  #main-content {
+    flex: 1;
+  }
+}

@@ -1,0 +1,51 @@
+@layer components {
+html{scroll-padding-top:78px;scroll-behavior:smooth}
+body{color:#191d22;font-family:var(--font-sans);-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}
+.shell{width:min(1200px,92%);margin-inline:auto}
+.likor-section p,.likor-footer address,.likor-footer p,dialog p{color:#59616a;line-height:1.63}
+a,button,summary,select,input[type=checkbox]{cursor:pointer}
+a,button{transition:color .2s,background .2s,border-color .2s}
+:focus-visible{outline:3px solid #e4002b;outline-offset:4px}
+.icon{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;flex:none}
+.btn,.round{display:inline-flex;align-items:center;justify-content:center;min-height:48px;border-radius:100px;font-size:14px;font-weight:600;gap:14px;padding:0 23px}
+.round{min-height:40px;width:40px;padding:0;border:1px solid #d4d7db;background:#fff}
+.red{background:var(--color-brand);color:white}
+.red:hover{background:#bd0028}
+.outline-btn{border:1px solid #26292c}
+.outline-btn:hover,.round:hover{background:#191d22;color:white;border-color:#191d22}
+
+.likor-header{position:sticky;top:0;background:#fff;border-bottom:1px solid #eaeaea;z-index:10}
+.admin-bar .likor-header{top:var(--wp-admin--admin-bar--height,32px)}
+.likor-header .shell{height:76px}
+.logo{width:142px}
+#site-menus{display:flex;gap:30px;font-size:14px;font-weight:550}
+#site-menus a:hover,.likor-footer a:hover{color:var(--color-brand)}
+.likor-header .btn{min-height:42px;padding-inline:19px}
+.likor-header .icon{transform:rotate(-45deg)}
+#toggle{display:none}
+
+.contacts{display:grid;gap:12px}
+.contacts a{display:flex;align-items:center;gap:12px;width:fit-content}
+.contacts a:hover{text-decoration:underline}
+.likor-footer{background:var(--color-warm);padding:60px 0;font-size:15px}
+.likor-footer address{font-style:normal;max-width:370px;margin-top:16px}
+.likor-footer dt:not(:empty){font-size:18px;font-weight:700;margin-bottom:19px}
+.likor-footer dd + dd{margin-top:10px}
+.likor-footer .footer-contacts dd + dd{margin-top:12px}
+.footer-contacts .icon{display:inline;vertical-align:middle;margin-right:12px}
+.footer-contacts a:hover{text-decoration:underline}
+@media(max-width:1023px){
+#toggle{display:grid;place-items:center;width:36px;height:40px}
+#toggle svg{transform:none}
+#site-menus{display:none;position:absolute;inset:100% 0 auto;background:white;padding:25px 5%;box-shadow:0 12px 18px #0001}
+#site-menus.open{display:grid;gap:20px}
+}
+@media(max-width:767px){
+.shell{width:calc(100% - 40px)}
+.likor-header .shell{height:64px}.logo{width:112px}
+.likor-header .btn{min-height:38px;padding:0 14px;font-size:13px;gap:6px}
+.btn{font-size:13px;padding:0 17px;gap:8px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+}

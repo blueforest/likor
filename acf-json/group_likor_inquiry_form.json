@@ -1,0 +1,63 @@
+{
+  "key": "group_likor_inquiry_form",
+  "title": "区块：询盘表单",
+  "fields": [
+    {
+      "key": "field_likor_inquiry_form_kicker",
+      "label": "顶部小标题",
+      "name": "kicker",
+      "type": "text",
+      "default_value": "Project inquiry"
+    },
+    {
+      "key": "field_likor_inquiry_form_section_title",
+      "label": "模块标题",
+      "name": "section_title",
+      "type": "textarea",
+      "instructions": "按回车换行，不需要输入 HTML。",
+      "rows": 2,
+      "new_lines": "",
+      "default_value": "Get a quote"
+    },
+    {
+      "key": "field_likor_inquiry_form_highlight",
+      "label": "高亮文字",
+      "name": "highlight",
+      "type": "text",
+      "instructions": "在标题末尾以红色显示。留空不显示。",
+      "default_value": "."
+    },
+    {
+      "key": "field_likor_inquiry_form_section_description",
+      "label": "模块描述",
+      "name": "section_description",
+      "type": "wysiwyg",
+      "tabs": "all",
+      "toolbar": "basic",
+      "media_upload": 0,
+      "instructions": "可说明回复时间与询盘要求。联系方式统一从「网站设置」读取，无需再次填写。"
+    },
+    {
+      "key": "field_likor_inquiry_form_submit_label",
+      "label": "提交按钮文案",
+      "name": "submit_label",
+      "type": "text",
+      "default_value": "Submit",
+      "instructions": "建议使用简短的英文文字。编辑器预览中无法提交表单。"
+    },
+    {
+      "key": "field_likor_inquiry_form_background_color",
+      "label": "背景颜色",
+      "name": "background_color",
+      "type": "button_group",
+      "choices": { "white": "白色 #ffffff", "warm": "暖灰色 #f8f7f3" },
+      "default_value": "white",
+      "return_format": "value",
+      "allow_null": 0,
+      "layout": "horizontal"
+    }
+  ],
+  "location": [[{ "param": "block", "operator": "==", "value": "acf/inquiry-form" }]],
+  "active": true,
+  "show_in_rest": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "likor",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./assets/css/app.min.css --watch=always & tailwindcss -i ./src/landing.css -o ./assets/css/landing.min.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/app.min.css --minify && tailwindcss -i ./src/landing.css -o ./assets/css/landing.min.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "tailwindcss": "^4.1.11"
+  }
+}

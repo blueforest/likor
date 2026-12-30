@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acf/custom-motor",
+  "title": "定制电机 · Custom Drone Motor",
+  "category": "likor",
+  "icon": "admin-tools",
+  "description": "展示电机定制方案、图片、视频和咨询入口。",
+  "keywords": ["OEM", "定制", "motor"],
+  "textdomain": "likor",
+  "supports": { "anchor": true, "align": false, "html": false },
+  "acf": { "blockVersion": 3, "mode": "preview", "renderTemplate": "render.php" }
+}

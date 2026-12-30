@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acf/about-us",
+  "title": "关于我们 · About Us",
+  "category": "likor",
+  "icon": "groups",
+  "description": "展示公司简介、团队图片、视频和联系按钮。",
+  "keywords": ["公司", "团队", "about"],
+  "textdomain": "likor",
+  "supports": { "anchor": true, "align": false, "html": false },
+  "acf": { "blockVersion": 3, "mode": "preview", "renderTemplate": "render.php" }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acf/faq",
+  "title": "常见问题 · FAQ",
+  "category": "likor",
+  "icon": "editor-help",
+  "description": "添加可展开的问答，拖动调整显示顺序。",
+  "keywords": ["问答", "帮助", "FAQ"],
+  "textdomain": "likor",
+  "supports": { "anchor": true, "align": false, "html": false },
+  "acf": { "blockVersion": 3, "mode": "preview", "renderTemplate": "render.php" }
+}

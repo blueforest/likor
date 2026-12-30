@@ -1,0 +1,8 @@
+@import "tailwindcss" source("../");
+@import "./css/theme.css";
+@import "./css/utilities.css";
+@import "./css/components.css";
+@import "./css/site.css";
+
+@source not "../pages";
+@source not "../assets/css";

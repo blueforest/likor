@@ -1,0 +1,85 @@
+{
+  "key": "group_likor_faq",
+  "title": "区块：常见问题",
+  "fields": [
+    {
+      "key": "field_likor_faq_kicker",
+      "label": "顶部小标题",
+      "name": "kicker",
+      "type": "text",
+      "default_value": "Buying guide"
+    },
+    {
+      "key": "field_likor_faq_section_title",
+      "label": "模块标题",
+      "name": "section_title",
+      "type": "textarea",
+      "instructions": "按回车换行，不需要输入 HTML。",
+      "rows": 2,
+      "new_lines": "",
+      "default_value": "Common questions"
+    },
+    {
+      "key": "field_likor_faq_highlight",
+      "label": "高亮文字",
+      "name": "highlight",
+      "type": "text",
+      "instructions": "在标题末尾以红色显示。留空不显示。",
+      "default_value": "."
+    },
+    {
+      "key": "field_likor_faq_section_description",
+      "label": "模块描述",
+      "name": "section_description",
+      "type": "wysiwyg",
+      "tabs": "all",
+      "toolbar": "basic",
+      "media_upload": 0,
+      "instructions": "显示在模块标题下。留空不显示。"
+    },
+    {
+      "key": "field_likor_faq_items",
+      "label": "问题列表",
+      "name": "items",
+      "type": "repeater",
+      "instructions": "每行添加一个问题与答案，拖动调整顺序。",
+      "layout": "block",
+      "button_label": "添加问答",
+      "collapsed": "field_likor_faq_items_question",
+      "sub_fields": [
+        {
+          "key": "field_likor_faq_items_question",
+          "label": "问题",
+          "name": "question",
+          "type": "text",
+          "required": 1
+        },
+        {
+          "key": "field_likor_faq_items_answer",
+          "label": "答案",
+          "name": "answer",
+          "type": "wysiwyg",
+          "tabs": "all",
+          "toolbar": "basic",
+          "media_upload": 0,
+          "instructions": "点击问题后展开显示，可使用段落、列表和链接。",
+          "required": 1
+        }
+      ]
+    },
+    {
+      "key": "field_likor_faq_background_color",
+      "label": "背景颜色",
+      "name": "background_color",
+      "type": "button_group",
+      "choices": { "white": "白色 #ffffff", "warm": "暖灰色 #f8f7f3" },
+      "default_value": "warm",
+      "return_format": "value",
+      "allow_null": 0,
+      "layout": "horizontal"
+    }
+  ],
+  "location": [[{ "param": "block", "operator": "==", "value": "acf/faq" }]],
+  "active": true,
+  "show_in_rest": 0
+}

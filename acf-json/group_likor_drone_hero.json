@@ -1,0 +1,150 @@
+{
+  "key": "group_likor_drone_hero",
+  "title": "无人机电机首屏",
+  "fields": [
+    {
+      "key": "field_likor_drone_hero_background_color",
+      "name": "background_color",
+      "label": "背景颜色",
+      "type": "button_group",
+      "choices": { "white": "白色（White）", "warm": "暖灰色（Warm Gray）" },
+      "default_value": "white",
+      "return_format": "value"
+    },
+    {
+      "key": "field_likor_drone_hero_kicker",
+      "name": "kicker",
+      "label": "顶部小标题",
+      "type": "text"
+    },
+    {
+      "key": "field_likor_drone_hero_section_title",
+      "name": "section_title",
+      "label": "主标题",
+      "type": "textarea",
+      "rows": 2,
+      "new_lines": "",
+      "required": 1,
+      "instructions": "回车换行。首个首屏区块使用一级标题，其余自动使用二级标题。"
+    },
+    {
+      "key": "field_likor_drone_hero_highlight",
+      "name": "highlight",
+      "label": "标题高亮文字",
+      "type": "text",
+      "instructions": "以红色紧接在主标题末尾。"
+    },
+    {
+      "key": "field_likor_drone_hero_section_description",
+      "name": "section_description",
+      "label": "描述信息",
+      "type": "wysiwyg",
+      "toolbar": "full",
+      "media_upload": 0
+    },
+    {
+      "key": "field_likor_drone_hero_selling_points",
+      "name": "selling_points",
+      "label": "产品卖点",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "添加卖点",
+      "sub_fields": [
+        { "key": "field_likor_drone_hero_point_text", "name": "text", "label": "卖点内容", "type": "text", "required": 1 }
+      ]
+    },
+    {
+      "key": "field_likor_drone_hero_primary_button",
+      "name": "primary_button",
+      "label": "主按钮",
+      "type": "link",
+      "return_format": "array",
+      "instructions": "设置链接和文案，例如链接至询盘区块 #quote。"
+    },
+    {
+      "key": "field_likor_drone_hero_secondary_button",
+      "name": "secondary_button",
+      "label": "次按钮",
+      "type": "link",
+      "return_format": "array",
+      "instructions": "设置链接和文案，例如链接至产品目录 #catalog。"
+    },
+    {
+      "key": "field_likor_drone_hero_certifications",
+      "name": "certifications",
+      "label": "认证图标",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "添加认证图标",
+      "instructions": "每个图标显示为 30 × 30 像素，请在媒体库填写认证名称作为替代文本。",
+      "sub_fields": [
+        {
+          "key": "field_likor_drone_hero_certification_image",
+          "name": "image",
+          "label": "认证图标",
+          "type": "image",
+          "required": 1,
+          "return_format": "id",
+          "preview_size": "thumbnail"
+        }
+      ]
+    },
+    {
+      "key": "field_likor_drone_hero_featured_motors",
+      "name": "featured_motors",
+      "label": "精选电机轮播",
+      "type": "repeater",
+      "layout": "row",
+      "button_label": "添加轮播项",
+      "collapsed": "field_likor_drone_hero_motor",
+      "instructions": "拖动轮播项调整顺序，产品参数来自所关联的已发布电机。留空则不展示轮播。",
+      "sub_fields": [
+        {
+          "key": "field_likor_drone_hero_motor",
+          "name": "motor",
+          "label": "关联电机产品",
+          "type": "post_object",
+          "required": 1,
+          "post_type": ["drone_motor"],
+          "post_status": ["publish"],
+          "return_format": "id",
+          "multiple": 0,
+          "ui": 1
+        },
+        {
+          "key": "field_likor_drone_hero_hero_image",
+          "name": "hero_image",
+          "label": "首屏专属图片",
+          "type": "image",
+          "return_format": "id",
+          "preview_size": "medium",
+          "instructions": "不上传时自动使用所选电机的产品主图。"
+        },
+        {
+          "key": "field_likor_drone_hero_image_alt",
+          "name": "image_alt",
+          "label": "图片替代文本（ALT）",
+          "type": "text",
+          "instructions": "留空则使用媒体库中的替代文本。"
+        }
+      ]
+    },
+    {
+      "key": "field_likor_drone_hero_stats",
+      "name": "stats",
+      "label": "底部统计数据",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "添加统计数据",
+      "instructions": "数值支持文字、范围和组合格式。单位单独填写时，前台会自动添加空格。",
+      "sub_fields": [
+        { "key": "field_likor_drone_hero_stat_value", "name": "value", "label": "数据数值", "type": "text", "required": 1 },
+        { "key": "field_likor_drone_hero_stat_unit", "name": "unit", "label": "单位（可选）", "type": "text" },
+        { "key": "field_likor_drone_hero_stat_label", "name": "label", "label": "数据说明", "type": "text" }
+      ]
+    }
+  ],
+  "location": [[{ "param": "block", "operator": "==", "value": "acf/drone-hero" }]],
+  "active": true,
+  "show_in_rest": 0
+}

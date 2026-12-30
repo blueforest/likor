@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acf/motor-catalog",
+  "title": "电机产品目录 · Find Your Motor",
+  "category": "likor",
+  "icon": "grid-view",
+  "description": "按全部、手动选择或产品分类展示电机，支持排序、视图切换和对比。",
+  "keywords": ["catalog", "产品", "电机"],
+  "textdomain": "likor",
+  "supports": { "anchor": true, "align": false, "html": false },
+  "acf": { "blockVersion": 3, "mode": "preview", "renderTemplate": "render.php" }
+}

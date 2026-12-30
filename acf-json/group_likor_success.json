@@ -1,0 +1,42 @@
+{
+  "key": "group_likor_success",
+  "title": "提交成功页内容",
+  "fields": [
+    {
+      "label": "成功标题",
+      "name": "success_title",
+      "type": "text",
+      "default_value": "Thank You for Your Inquiry!",
+      "key": "field_likor_success_success_title"
+    },
+    {
+      "label": "成功描述",
+      "name": "success_description",
+      "type": "wysiwyg",
+      "default_value": "We have received your inquiry. Our technical team will get back to you within 24–48 working hours via email or phone.",
+      "media_upload": 0,
+      "toolbar": "basic",
+      "tabs": "all",
+      "key": "field_likor_success_success_description"
+    },
+    {
+      "label": "返回按钮",
+      "name": "success_button",
+      "type": "link",
+      "instructions": "留空时使用 Back to Home，返回网站首页。",
+      "return_format": "array",
+      "key": "field_likor_success_success_button"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "template-submit-success.php"
+      }
+    ]
+  ],
+  "active": true,
+  "show_in_rest": 0
+}

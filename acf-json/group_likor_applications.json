@@ -1,0 +1,119 @@
+{
+  "key": "group_likor_applications",
+  "title": "区块：应用场景",
+  "fields": [
+    {
+      "key": "field_likor_applications_kicker",
+      "label": "顶部小标题",
+      "name": "kicker",
+      "type": "text",
+      "default_value": "Applications"
+    },
+    {
+      "key": "field_likor_applications_section_title",
+      "label": "模块标题",
+      "name": "section_title",
+      "type": "textarea",
+      "instructions": "按回车换行，不需要输入 HTML。",
+      "rows": 2,
+      "new_lines": "",
+      "default_value": "What are you building"
+    },
+    {
+      "key": "field_likor_applications_highlight",
+      "label": "高亮文字",
+      "name": "highlight",
+      "type": "text",
+      "instructions": "在标题末尾以红色显示。留空不显示。",
+      "default_value": "?"
+    },
+    {
+      "key": "field_likor_applications_section_description",
+      "label": "模块描述",
+      "name": "section_description",
+      "type": "wysiwyg",
+      "tabs": "all",
+      "toolbar": "basic",
+      "media_upload": 0,
+      "instructions": "显示在标题与卡片之间。留空不显示。"
+    },
+    {
+      "key": "field_likor_applications_items",
+      "label": "应用场景列表",
+      "name": "items",
+      "type": "repeater",
+      "instructions": "每行对应一张卡片，拖动调整顺序。",
+      "layout": "block",
+      "button_label": "添加应用场景",
+      "collapsed": "field_likor_applications_items_title",
+      "sub_fields": [
+        {
+          "key": "field_likor_applications_items_image",
+          "label": "场景图片",
+          "name": "image",
+          "type": "image",
+          "return_format": "id",
+          "preview_size": "medium",
+          "instructions": "在媒体库填写图片的替代文本。"
+        },
+        {
+          "key": "field_likor_applications_items_title",
+          "label": "场景标题",
+          "name": "title",
+          "type": "text",
+          "required": 1
+        },
+        {
+          "key": "field_likor_applications_items_description",
+          "label": "场景描述",
+          "name": "description",
+          "type": "wysiwyg",
+          "tabs": "all",
+          "toolbar": "basic",
+          "media_upload": 0,
+          "instructions": "填写场景说明，可使用段落、列表和链接。"
+        },
+        {
+          "key": "field_likor_applications_items_link",
+          "label": "卡片链接",
+          "name": "link",
+          "type": "link",
+          "return_format": "array",
+          "instructions": "跳到本页询盘表单请填写 #quote。留空将显示为普通图文卡片。"
+        },
+        {
+          "key": "field_likor_applications_items_project",
+          "label": "询盘项目名称",
+          "name": "project",
+          "type": "text",
+          "instructions": "点击卡片前往本页询盘表单时自动带入此项目名称。留空不填充。"
+        },
+        {
+          "key": "field_likor_applications_items_contain",
+          "label": "完整显示图片",
+          "name": "contain",
+          "type": "true_false",
+          "instructions": "产品图可开启以保留完整轮廓；场景照片可关闭以裁切铺满。",
+          "default_value": 0,
+          "ui": 1,
+          "ui_on_text": "完整",
+          "ui_off_text": "铺满"
+        }
+      ]
+    },
+    {
+      "key": "field_likor_applications_background_color",
+      "label": "背景颜色",
+      "name": "background_color",
+      "type": "button_group",
+      "choices": { "white": "白色 #ffffff", "warm": "暖灰色 #f8f7f3" },
+      "default_value": "warm",
+      "return_format": "value",
+      "allow_null": 0,
+      "layout": "horizontal"
+    }
+  ],
+  "location": [[{ "param": "block", "operator": "==", "value": "acf/applications" }]],
+  "active": true,
+  "show_in_rest": 0
+}

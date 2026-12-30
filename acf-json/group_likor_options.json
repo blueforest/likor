@@ -1,0 +1,203 @@
+{
+  "key": "group_likor_options",
+  "title": "网站公共信息",
+  "fields": [
+    {
+      "label": "公司信息",
+      "name": "company_tab",
+      "type": "tab",
+      "key": "field_likor_options_company_tab"
+    },
+    {
+      "label": "网站标志",
+      "name": "site_logo",
+      "type": "image",
+      "instructions": "可上传静态路径 SVG。替代文本在媒体库维护。",
+      "return_format": "id",
+      "preview_size": "medium",
+      "key": "field_likor_options_site_logo"
+    },
+    {
+      "label": "公司地址",
+      "name": "company_address",
+      "type": "textarea",
+      "rows": 3,
+      "key": "field_likor_options_company_address"
+    },
+    {
+      "label": "联系邮箱",
+      "name": "company_email",
+      "type": "email",
+      "key": "field_likor_options_company_email"
+    },
+    {
+      "label": "联系电话",
+      "name": "company_phone",
+      "type": "text",
+      "key": "field_likor_options_company_phone"
+    },
+    {
+      "label": "WhatsApp",
+      "name": "company_whatsapp",
+      "type": "text",
+      "instructions": "包含国际区号，例如 +86；系统会清理空格和分隔符。",
+      "key": "field_likor_options_company_whatsapp"
+    },
+    {
+      "label": "版权信息",
+      "name": "copyright_text",
+      "type": "text",
+      "key": "field_likor_options_copyright_text"
+    },
+    {
+      "label": "社交媒体",
+      "name": "social_media",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "添加平台",
+      "sub_fields": [
+        {
+          "label": "平台名称",
+          "name": "name",
+          "type": "text",
+          "required": 1,
+          "key": "field_likor_options_social_media_name"
+        },
+        {
+          "label": "平台图标",
+          "name": "icon",
+          "type": "image",
+          "return_format": "id",
+          "preview_size": "medium",
+          "key": "field_likor_options_social_media_icon"
+        },
+        {
+          "label": "平台链接",
+          "name": "link",
+          "type": "link",
+          "required": 1,
+          "return_format": "array",
+          "key": "field_likor_options_social_media_link"
+        }
+      ],
+      "key": "field_likor_options_social_media"
+    },
+    {
+      "label": "导航与页脚",
+      "name": "navigation_tab",
+      "type": "tab",
+      "key": "field_likor_options_navigation_tab"
+    },
+    {
+      "label": "页头导航",
+      "name": "header_links",
+      "type": "repeater",
+      "button_label": "添加链接",
+      "layout": "table",
+      "sub_fields": [
+        {
+          "label": "链接",
+          "name": "link",
+          "type": "link",
+          "required": 1,
+          "return_format": "array",
+          "key": "field_likor_options_header_links_link"
+        }
+      ],
+      "key": "field_likor_options_header_links"
+    },
+    {
+      "label": "页头按钮",
+      "name": "header_button",
+      "type": "link",
+      "return_format": "array",
+      "key": "field_likor_options_header_button"
+    },
+    {
+      "label": "页脚产品栏标题",
+      "name": "footer_products_title",
+      "type": "text",
+      "key": "field_likor_options_footer_products_title"
+    },
+    {
+      "label": "页脚链接",
+      "name": "footer_links",
+      "type": "repeater",
+      "button_label": "添加链接",
+      "layout": "table",
+      "sub_fields": [
+        {
+          "label": "链接",
+          "name": "link",
+          "type": "link",
+          "required": 1,
+          "return_format": "array",
+          "key": "field_likor_options_footer_links_link"
+        }
+      ],
+      "key": "field_likor_options_footer_links"
+    },
+    {
+      "label": "页脚联系栏标题",
+      "name": "footer_contact_title",
+      "type": "text",
+      "key": "field_likor_options_footer_contact_title"
+    },
+    {
+      "label": "产品与询盘",
+      "name": "inquiry_tab",
+      "type": "tab",
+      "key": "field_likor_options_inquiry_tab"
+    },
+    {
+      "label": "产品弹窗公共说明",
+      "name": "motor_disclaimer",
+      "type": "wysiwyg",
+      "media_upload": 0,
+      "toolbar": "basic",
+      "tabs": "all",
+      "key": "field_likor_options_motor_disclaimer"
+    },
+    {
+      "label": "详情询盘按钮文案",
+      "name": "quote_button_text",
+      "type": "text",
+      "default_value": "Request a Quote",
+      "key": "field_likor_options_quote_button_text"
+    },
+    {
+      "label": "询盘通知收件邮箱",
+      "name": "notification_email",
+      "type": "email",
+      "instructions": "留空时使用联系邮箱。",
+      "key": "field_likor_options_notification_email"
+    },
+    {
+      "label": "提交成功页",
+      "name": "success_page",
+      "type": "post_object",
+      "return_format": "id",
+      "allow_null": 1,
+      "post_type": [
+        "page"
+      ],
+      "post_status": [
+        "publish"
+      ],
+      "ui": 1,
+      "instructions": "选择使用「询盘提交成功」模板的页面；默认 /submit-success/。",
+      "key": "field_likor_options_success_page"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "options_page",
+        "operator": "==",
+        "value": "likor-settings"
+      }
+    ]
+  ],
+  "active": true,
+  "show_in_rest": 0
+}

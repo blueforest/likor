@@ -1,0 +1,147 @@
+{
+  "key": "group_likor_motor_catalog",
+  "title": "电机产品目录",
+  "fields": [
+    {
+      "key": "field_likor_motor_catalog_background_color",
+      "name": "background_color",
+      "label": "背景颜色",
+      "type": "button_group",
+      "choices": { "white": "白色（White）", "warm": "暖灰色（Warm Gray）" },
+      "default_value": "warm",
+      "return_format": "value"
+    },
+    {
+      "key": "field_likor_motor_catalog_kicker",
+      "name": "kicker",
+      "label": "顶部小标题",
+      "type": "text"
+    },
+    {
+      "key": "field_likor_motor_catalog_section_title",
+      "name": "section_title",
+      "label": "模块标题",
+      "type": "textarea",
+      "rows": 2,
+      "new_lines": "",
+      "required": 1,
+      "instructions": "回车换行，标题使用二级标题。"
+    },
+    {
+      "key": "field_likor_motor_catalog_highlight",
+      "name": "highlight",
+      "label": "标题高亮文字",
+      "type": "text",
+      "instructions": "以红色紧接在标题末尾。"
+    },
+    {
+      "key": "field_likor_motor_catalog_section_description",
+      "name": "section_description",
+      "label": "模块描述",
+      "type": "wysiwyg",
+      "toolbar": "full",
+      "media_upload": 0
+    },
+    {
+      "key": "field_likor_motor_catalog_product_source",
+      "name": "product_source",
+      "label": "产品来源",
+      "type": "button_group",
+      "choices": { "all": "全部已发布产品", "manual": "手动选择产品", "category": "按分类选择产品" },
+      "default_value": "all",
+      "return_format": "value",
+      "instructions": "全部和分类模式会自动包含新发布的相应电机。"
+    },
+    {
+      "key": "field_likor_motor_catalog_selected_motors",
+      "name": "selected_motors",
+      "label": "选择产品",
+      "type": "relationship",
+      "post_type": ["drone_motor"],
+      "post_status": ["publish"],
+      "return_format": "id",
+      "filters": ["search"],
+      "elements": [],
+      "required": 1,
+      "min": 1,
+      "instructions": "按型号搜索，结合 KV 区分版本。拖动已选产品可调整默认顺序。",
+      "conditional_logic": [[{ "field": "field_likor_motor_catalog_product_source", "operator": "==", "value": "manual" }]]
+    },
+    {
+      "key": "field_likor_motor_catalog_motor_category",
+      "name": "motor_category",
+      "label": "产品分类",
+      "type": "taxonomy",
+      "taxonomy": "motor_category",
+      "field_type": "multi_select",
+      "return_format": "id",
+      "required": 1,
+      "add_term": 0,
+      "load_terms": 0,
+      "save_terms": 0,
+      "instructions": "可选择多个分类，显示属于任一所选分类或其子分类的已发布产品。",
+      "conditional_logic": [[{ "field": "field_likor_motor_catalog_product_source", "operator": "==", "value": "category" }]]
+    },
+    {
+      "key": "field_likor_motor_catalog_default_sort",
+      "name": "default_sort",
+      "label": "默认排序",
+      "type": "select",
+      "choices": {
+        "default": "默认顺序",
+        "model": "产品型号升序",
+        "peak": "最大拉力从高到低",
+        "weight": "重量从低到高",
+        "kv": "KV 从低到高"
+      },
+      "default_value": "default",
+      "return_format": "value",
+      "instructions": "默认顺序：手动模式尊重拖动顺序；其他模式按产品排序值升序，同值时按产品编号升序。"
+    },
+    {
+      "key": "field_likor_motor_catalog_default_view",
+      "name": "default_view",
+      "label": "默认展示方式",
+      "type": "button_group",
+      "choices": { "grid": "网格", "list": "列表" },
+      "default_value": "grid",
+      "return_format": "value"
+    },
+    {
+      "key": "field_likor_motor_catalog_enable_compare",
+      "name": "enable_compare",
+      "label": "开启产品对比",
+      "type": "true_false",
+      "ui": 1,
+      "default_value": 1,
+      "instructions": "允许访客选择两至三个电机进行对比。"
+    },
+    {
+      "key": "field_likor_motor_catalog_enable_sort",
+      "name": "enable_sort",
+      "label": "开启排序",
+      "type": "true_false",
+      "ui": 1,
+      "default_value": 1
+    },
+    {
+      "key": "field_likor_motor_catalog_enable_view_switch",
+      "name": "enable_view_switch",
+      "label": "开启视图切换",
+      "type": "true_false",
+      "ui": 1,
+      "default_value": 1
+    },
+    {
+      "key": "field_likor_motor_catalog_footnote",
+      "name": "footnote",
+      "label": "目录底部说明",
+      "type": "wysiwyg",
+      "toolbar": "full",
+      "media_upload": 0
+    }
+  ],
+  "location": [[{ "param": "block", "operator": "==", "value": "acf/motor-catalog" }]],
+  "active": true,
+  "show_in_rest": 0
+}

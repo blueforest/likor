@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acf/applications",
+  "title": "应用场景 · Applications",
+  "category": "likor",
+  "icon": "grid-view",
+  "description": "以图文卡片展示应用场景，可将所选项目带入询盘。",
+  "keywords": ["应用", "项目", "applications"],
+  "textdomain": "likor",
+  "supports": { "anchor": true, "align": false, "html": false },
+  "acf": { "blockVersion": 3, "mode": "preview", "renderTemplate": "render.php" }
+}

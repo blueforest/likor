@@ -1,0 +1,79 @@
+{
+  "key": "group_likor_about_us",
+  "title": "区块：关于我们",
+  "fields": [
+    {
+      "key": "field_likor_about_us_kicker",
+      "label": "顶部小标题",
+      "name": "kicker",
+      "type": "text",
+      "default_value": "About us"
+    },
+    {
+      "key": "field_likor_about_us_section_title",
+      "label": "模块标题",
+      "name": "section_title",
+      "type": "textarea",
+      "instructions": "按回车换行，不需要输入 HTML。",
+      "rows": 2,
+      "new_lines": "",
+      "default_value": "Motor design and manufacturing since 2005"
+    },
+    {
+      "key": "field_likor_about_us_highlight",
+      "label": "高亮文字",
+      "name": "highlight",
+      "type": "text",
+      "instructions": "在标题末尾以红色显示。留空不显示。",
+      "default_value": "."
+    },
+    {
+      "key": "field_likor_about_us_section_description",
+      "label": "模块描述",
+      "name": "section_description",
+      "type": "wysiwyg",
+      "tabs": "all",
+      "toolbar": "basic",
+      "media_upload": 0,
+      "instructions": "填写公司简介，可使用段落、列表和链接。"
+    },
+    {
+      "key": "field_likor_about_us_button",
+      "label": "联系按钮",
+      "name": "button",
+      "type": "link",
+      "return_format": "array",
+      "instructions": "设置按钮文字和地址。跳到本页询盘表单请填写 #quote。"
+    },
+    {
+      "key": "field_likor_about_us_image",
+      "label": "公司图片",
+      "name": "image",
+      "type": "image",
+      "return_format": "id",
+      "preview_size": "medium",
+      "instructions": "显示比例为 6:5。在媒体库填写图片的替代文本。"
+    },
+    {
+      "key": "field_likor_about_us_video_url",
+      "label": "公司视频",
+      "name": "video_url",
+      "type": "url",
+      "instructions": "填写 YouTube 视频、Shorts 或 youtu.be 短链接。留空隐藏播放按钮。"
+    },
+    {
+      "key": "field_likor_about_us_background_color",
+      "label": "背景颜色",
+      "name": "background_color",
+      "type": "button_group",
+      "choices": { "white": "白色 #ffffff", "warm": "暖灰色 #f8f7f3" },
+      "default_value": "white",
+      "return_format": "value",
+      "allow_null": 0,
+      "layout": "horizontal"
+    }
+  ],
+  "location": [[{ "param": "block", "operator": "==", "value": "acf/about-us" }]],
+  "active": true,
+  "show_in_rest": 0
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acf/drone-hero",
+  "title": "无人机电机首屏 · Drone Hero",
+  "category": "likor",
+  "icon": "slides",
+  "description": "展示卖点、认证、精选电机轮播和统计数据。",
+  "keywords": ["hero", "轮播", "电机"],
+  "textdomain": "likor",
+  "supports": { "anchor": true, "align": false, "html": false },
+  "acf": { "blockVersion": 3, "mode": "preview", "renderTemplate": "render.php" }
+}

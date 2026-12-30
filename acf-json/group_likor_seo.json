@@ -1,0 +1,24 @@
+{
+  "key": "group_likor_seo",
+  "title": "搜索摘要",
+  "fields": [
+    {
+      "label": "页面描述",
+      "name": "_likor_description",
+      "type": "textarea",
+      "rows": 3,
+      "key": "field_likor_seo__likor_description"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "page"
+      }
+    ]
+  ],
+  "active": true,
+  "show_in_rest": 0
+}

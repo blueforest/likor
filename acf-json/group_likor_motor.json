@@ -1,0 +1,153 @@
+{
+  "key": "group_likor_motor",
+  "title": "电机产品资料",
+  "fields": [
+    {
+      "key": "field_likor_motor_basic_tab",
+      "label": "基本信息",
+      "name": "",
+      "type": "tab",
+      "placement": "top"
+    },
+    {
+      "key": "field_likor_motor_image",
+      "label": "产品主图",
+      "name": "motor_image",
+      "type": "image",
+      "required": 1,
+      "return_format": "id",
+      "preview_size": "medium",
+      "instructions": "用于产品卡片、详情和对比。请在媒体库填写替代文本。"
+    },
+    {
+      "key": "field_likor_motor_description",
+      "label": "产品简介",
+      "name": "motor_description",
+      "type": "wysiwyg",
+      "tabs": "all",
+      "toolbar": "full",
+      "media_upload": 0,
+      "instructions": "显示在产品详情中，留空则不显示。"
+    },
+    {
+      "key": "field_likor_motor_video",
+      "label": "产品视频",
+      "name": "motor_video",
+      "type": "url",
+      "instructions": "填写 YouTube 视频链接（支持 Shorts、watch 和 youtu.be），留空则隐藏播放按钮。"
+    },
+    {
+      "key": "field_likor_motor_pdf",
+      "label": "产品说明书（PDF）",
+      "name": "motor_pdf",
+      "type": "file",
+      "return_format": "id",
+      "mime_types": "pdf",
+      "instructions": "上传 PDF 后，产品详情中将显示下载链接。"
+    },
+    {
+      "key": "field_likor_motor_photo_note",
+      "label": "卡片图片说明",
+      "name": "motor_photo_note",
+      "type": "text",
+      "instructions": "图片与实际产品版本不一致时，可在型号下方显示简短说明。"
+    },
+    {
+      "key": "field_likor_motor_note",
+      "label": "产品备注",
+      "name": "motor_note",
+      "type": "textarea",
+      "rows": 3,
+      "new_lines": "",
+      "instructions": "显示在详情及对比弹窗中，不能填写内部信息。"
+    },
+    {
+      "key": "field_likor_motor_specs_tab",
+      "label": "技术参数",
+      "name": "",
+      "type": "tab",
+      "placement": "top"
+    },
+    {
+      "key": "field_likor_motor_kv",
+      "label": "KV 值",
+      "name": "motor_kv",
+      "type": "number",
+      "required": 1,
+      "min": 1,
+      "step": 1,
+      "append": "KV",
+      "instructions": "只输入数字，不带单位。同型号不同 KV 请分别添加为独立产品。"
+    },
+    {
+      "key": "field_likor_motor_battery",
+      "label": "电池规格",
+      "name": "motor_battery",
+      "type": "text",
+      "required": 1,
+      "instructions": "直接填写电池规格，例如 6S、8S 或 12S。"
+    },
+    {
+      "key": "field_likor_motor_propeller",
+      "label": "螺旋桨规格",
+      "name": "motor_propeller",
+      "type": "text",
+      "required": 1,
+      "instructions": "按原始规格填写，保留前导零、连字符和其他标记。"
+    },
+    {
+      "key": "field_likor_motor_weight",
+      "label": "电机重量（含线）",
+      "name": "motor_weight",
+      "type": "number",
+      "required": 1,
+      "min": 0,
+      "step": "any",
+      "append": "g",
+      "instructions": "以克为单位，可以填写小数。"
+    },
+    {
+      "key": "field_likor_motor_peak_thrust",
+      "label": "最大拉力",
+      "name": "motor_peak_thrust",
+      "type": "number",
+      "required": 1,
+      "min": 0,
+      "step": "any",
+      "append": "gf",
+      "instructions": "仅填写原始 gf 数值，前台会换算为 kgf 并保留两位小数。"
+    },
+    {
+      "key": "field_likor_motor_esc",
+      "label": "推荐电调",
+      "name": "motor_esc",
+      "type": "text",
+      "required": 1,
+      "instructions": "填写数值或范围并注明单位，例如 90-100A。"
+    },
+    {
+      "key": "field_likor_motor_extra_tab",
+      "label": "扩展参数",
+      "name": "",
+      "type": "tab",
+      "placement": "top"
+    },
+    {
+      "key": "field_likor_motor_extra_specs",
+      "label": "额外技术参数",
+      "name": "extra_specs",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "添加参数",
+      "instructions": "同一参数在不同电机中请使用相同名称，以便对比时自动对齐。无需扩展时留空。",
+      "sub_fields": [
+        { "key": "field_likor_motor_extra_name", "label": "参数名称", "name": "name", "type": "text", "required": 1 },
+        { "key": "field_likor_motor_extra_value", "label": "参数值", "name": "value", "type": "text", "required": 1 },
+        { "key": "field_likor_motor_extra_unit", "label": "参数单位（可选）", "name": "unit", "type": "text" }
+      ]
+    }
+  ],
+  "location": [[{ "param": "post_type", "operator": "==", "value": "drone_motor" }]],
+  "active": true,
+  "show_in_rest": 0
+}

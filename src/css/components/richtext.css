@@ -1,0 +1,23 @@
+@layer components {
+  .richtext {
+    line-height: 1.75;
+    overflow-wrap: anywhere;
+  }
+
+  .richtext > * + * {
+    margin-block-start: 1em;
+  }
+
+  .richtext :where(h1, h2, h3, h4, h5, h6) {
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  .richtext h1 { font-size: 2rem; }
+  .richtext h2 { font-size: 1.5rem; }
+  .richtext h3 { font-size: 1.25rem; }
+  .richtext :where(ul, ol) { padding-inline-start: 1.5em; }
+  .richtext ul { list-style: disc; }
+  .richtext ol { list-style: decimal; }
+  .richtext a { text-decoration: underline; }
+}

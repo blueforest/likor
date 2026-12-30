@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acf/inquiry-form",
+  "title": "询盘表单 · Get a Quote",
+  "category": "likor",
+  "icon": "email-alt",
+  "description": "显示网站联系方式并接收项目询盘。编辑器中不提交数据。",
+  "keywords": ["报价", "询盘", "quote"],
+  "textdomain": "likor",
+  "supports": { "anchor": true, "align": false, "html": false },
+  "acf": { "blockVersion": 3, "mode": "preview", "renderTemplate": "render.php" }
+}
